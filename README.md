@@ -1,8 +1,7 @@
 # 結城 ゆい
 - Website: [ゆいのページ](https://yuino.dev/)
 - Blog: [ゆいブログ](https://yuino.dev/blog)
-- サイトリポジトリ: [yuino_dev](https://github.com/Yuki-Yui/yuino_dev)
-  - 公開版: [Yuino.dev-Public](https://github.com/Yuki-Yui/Yuino.dev-Public)
+- サイトリポジトリ: [yuino.dev](https://github.com/Yuki-Yui/yuino.dev)
 
 ## 工研
 - Web: [www.koken.club.uec.ac.jp](https://github.com/ueckoken/www.koken.club.uec.ac.jp)
